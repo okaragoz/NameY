@@ -4,6 +4,8 @@ A clean little desktop app for tidying up a folder of academic PDFs. Point it at
 directory, let it read the metadata out of every PDF, then batch-rename the files
 into a consistent scheme like `Karagoz_2024_Decollement-rheology.pdf`.
 
+![UI Screenshot](src/ui.png)
+
 Built with Python and PySide6 (Qt), so it runs natively on Apple Silicon.
 
 ## What it does
@@ -114,3 +116,5 @@ flagged in the Source column as `OCR` so you know to double-check them.
 | `icon.png`           | The app icon.                                      |
 | `build_macos.sh`     | Builds a standalone `NameY.app`.                   |
 | `requirements.txt`   | Python dependencies.                               |
+
+Version: v0.0.1
